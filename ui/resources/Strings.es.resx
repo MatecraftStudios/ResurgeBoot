@@ -62,7 +62,9 @@ Unidad: {0}</value></data>
   <data name="Err_NoModel" xml:space="preserve"><value>Primero elige el modelo de tu Mac con «Elegir dispositivo».</value></data>
   <data name="Err_NoVersion" xml:space="preserve"><value>Elige una versión de macOS.</value></data>
   <data name="Err_NoUsb" xml:space="preserve"><value>Conecta un pendrive y elígelo en «Unidad USB».</value></data>
-  <data name="Err_EngineMissing" xml:space="preserve"><value>No se encontró el motor de ResurgeBoot (carpeta «engine» junto al programa).</value></data>
+  <data name="Err_EngineMissing" xml:space="preserve"><value>No se encontró el motor de ResurgeBoot (carpeta «engine» junto al programa).
+
+Si has abierto ResurgeBoot directamente desde el ZIP, primero descomprímelo: clic derecho en el ZIP → «Extraer todo...», y abre ResurgeBoot.exe desde la carpeta extraída.</value></data>
   <data name="Err_EngineNoResult" xml:space="preserve"><value>El motor no devolvió ningún resultado.</value></data>
   <data name="Err_EngineLoad" xml:space="preserve"><value>No se pudieron cargar los datos del motor:
 

@@ -62,7 +62,9 @@ Drive: {0}</value></data>
   <data name="Err_NoModel" xml:space="preserve"><value>First choose your Mac model with “Choose device”.</value></data>
   <data name="Err_NoVersion" xml:space="preserve"><value>Choose a macOS version.</value></data>
   <data name="Err_NoUsb" xml:space="preserve"><value>Plug in a USB drive and select it in “USB drive”.</value></data>
-  <data name="Err_EngineMissing" xml:space="preserve"><value>The ResurgeBoot engine was not found (“engine” folder next to the program).</value></data>
+  <data name="Err_EngineMissing" xml:space="preserve"><value>The ResurgeBoot engine was not found (“engine” folder next to the program).
+
+If you opened ResurgeBoot directly from the ZIP, extract it first: right-click the ZIP → “Extract All...”, then open ResurgeBoot.exe from the extracted folder.</value></data>
   <data name="Err_EngineNoResult" xml:space="preserve"><value>The engine returned no result.</value></data>
   <data name="Err_EngineLoad" xml:space="preserve"><value>Could not load data from the engine:
 

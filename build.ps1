@@ -8,7 +8,8 @@ Resultado:
         engine\_internal\...      bibliotecas, base de datos y código de Dortania/Acidanthera
         README.md, README.en.md, LICENSE.txt, THIRD-PARTY-NOTICES.txt
         SHA256SUMS.txt                sumas SHA-256 de los dos .exe
-    dist\ResurgeBoot-<versión>.zip    la misma carpeta comprimida
+    dist\ResurgeBoot-<versión>.zip    lo mismo comprimido, SIN carpeta dentro: al abrir el ZIP
+                                      se ve ResurgeBoot.exe directamente
     dist\ResurgeBoot-<versión>.zip.sha256   suma SHA-256 del ZIP (para publicarla con la release)
 
 Requisitos para COMPILAR (no para usar ResurgeBoot):
@@ -153,7 +154,8 @@ if (Test-Path $zip) { Remove-Item $zip -Force }
 # El antivirus suele analizar los .exe recién copiados y los bloquea unos segundos:
 # se reintenta un par de veces antes de dar error.
 for ($i = 1; $i -le 4; $i++) {
-    try { Compress-Archive -Path $out -DestinationPath $zip -ErrorAction Stop; break }
+    # "$out\*" (el contenido, no la carpeta): así ResurgeBoot.exe queda a la vista al abrir el ZIP.
+    try { Compress-Archive -Path (Join-Path $out '*') -DestinationPath $zip -ErrorAction Stop; break }
     catch {
         if (Test-Path $zip) { Remove-Item $zip -Force }
         if ($i -eq 4) { throw }
