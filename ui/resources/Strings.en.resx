@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textos de ResurgeBoot (English). Cada <data> es un texto: name = clave usada en el código (L.T("clave")). -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Title" xml:space="preserve"><value>ResurgeBoot</value></data>
+  <data name="Main_GroupDevice" xml:space="preserve"><value>Target Mac</value></data>
+  <data name="Main_NoDevice" xml:space="preserve"><value>No model selected</value></data>
+  <data name="Main_ChooseDevice" xml:space="preserve"><value>Choose device...</value></data>
+  <data name="Main_Version" xml:space="preserve"><value>macOS version</value></data>
+  <data name="Main_Usb" xml:space="preserve"><value>USB drive</value></data>
+  <data name="Main_RefreshTip" xml:space="preserve"><value>Search for USB drives again</value></data>
+  <data name="Main_NoUsb" xml:space="preserve"><value>No USB drive found</value></data>
+  <data name="Main_Simulate" xml:space="preserve"><value>Simulation mode (nothing is written to the drive)</value></data>
+  <data name="Main_Start" xml:space="preserve"><value>START</value></data>
+  <data name="Main_Close" xml:space="preserve"><value>CLOSE</value></data>
+  <data name="Main_Language" xml:space="preserve"><value>Language:</value></data>
+  <data name="Main_Loading" xml:space="preserve"><value>Loading engine data...</value></data>
+  <data name="Main_Ready" xml:space="preserve"><value>Ready</value></data>
+  <data name="Main_SearchingUsb" xml:space="preserve"><value>Looking for USB drives...</value></data>
+  <data name="Main_UsbCount" xml:space="preserve"><value>{0} USB drive(s) found</value></data>
+  <data name="Main_NotAdmin" xml:space="preserve"><value>Not running as administrator: simulation only.</value></data>
+  <data name="Main_ChooseFirst" xml:space="preserve"><value>Choose your Mac model first</value></data>
+  <data name="Main_About" xml:space="preserve"><value>About</value></data>
+  <data name="About_Text" xml:space="preserve"><value>ResurgeBoot creates a USB drive to install macOS on old unsupported Macs, using Dortania's OpenCore Legacy Patcher.
+
+ResurgeBoot is not an official project and is not affiliated with Dortania, Acidanthera or Apple.
+"Mac" and "macOS" are trademarks of Apple Inc.
+It uses OpenCore Legacy Patcher and macrecovery (OpenCorePkg), both open source (BSD license).</value></data>
+  <data name="Ver_Recommended" xml:space="preserve"><value>recommended</value></data>
+  <data name="Ver_Beta" xml:space="preserve"><value>beta</value></data>
+  <data name="Ver_probada" xml:space="preserve"><value>tested</value></data>
+  <data name="Ver_parcial" xml:space="preserve"><value>partly tested</value></data>
+  <data name="Ver_fallida" xml:space="preserve"><value>failed in tests</value></data>
+  <data name="Ver_sin_probar" xml:space="preserve"><value>untested</value></data>
+  <data name="Verif_probada" xml:space="preserve"><value>Tested on a real Mac ({0}): {1} ({2})</value></data>
+  <data name="Verif_parcial" xml:space="preserve"><value>Only partly tested on a real Mac ({0}): {1} ({2})</value></data>
+  <data name="Verif_fallida" xml:space="preserve"><value>Failed when tested on a real Mac ({0}): {1} ({2}). You can try, but it will probably not work.</value></data>
+  <data name="Verif_Untested" xml:space="preserve"><value>Nobody has tested it on this model yet. If you try it, please tell us the result.</value></data>
+  <data name="Ver_Native" xml:space="preserve"><value>natively supported</value></data>
+  <data name="Eth_Title" xml:space="preserve"><value>Wired internet (Ethernet)</value></data>
+  <data name="Eth_Yes" xml:space="preserve"><value>You will need to connect the Mac to the internet with a cable (Ethernet). The installer downloads macOS from Apple, and this Mac's Wi-Fi will not work until root patches are applied.</value></data>
+  <data name="Eth_Check" xml:space="preserve"><value>You may need wired internet (Ethernet): it is not confirmed that this Mac's Wi-Fi works during installation.</value></data>
+  <data name="Eth_Adapter" xml:space="preserve"><value>This Mac has no Ethernet port: you will need a USB or Thunderbolt to Ethernet adapter.</value></data>
+  <data name="Eth_AskContinue" xml:space="preserve"><value>Do you have a wired connection for the Mac and want to continue?</value></data>
+  <data name="Beta_Warning" xml:space="preserve"><value>{0} on this Mac uses OpenCore Legacy Patcher {1}, which is still a test (beta) version from Dortania.</value></data>
+  <data name="Native_Warning" xml:space="preserve"><value>Your Mac natively supports {0}: OpenCore is not needed for this version.</value></data>
+  <data name="Confirm_Title" xml:space="preserve"><value>Confirm erase</value></data>
+  <data name="Confirm_Text" xml:space="preserve"><value>EVERYTHING on this drive will be ERASED:
+
+    {0}
+    {1}
+
+This cannot be undone. Are you sure you want to continue?</value></data>
+  <data name="Confirm_Simulate" xml:space="preserve"><value>Simulation mode: the steps will be shown without writing anything.
+
+Drive: {0}</value></data>
+  <data name="Confirm_NoDrive" xml:space="preserve"><value>(none)</value></data>
+  <data name="Err_Title" xml:space="preserve"><value>ResurgeBoot</value></data>
+  <data name="Err_NoModel" xml:space="preserve"><value>First choose your Mac model with “Choose device”.</value></data>
+  <data name="Err_NoVersion" xml:space="preserve"><value>Choose a macOS version.</value></data>
+  <data name="Err_NoUsb" xml:space="preserve"><value>Plug in a USB drive and select it in “USB drive”.</value></data>
+  <data name="Err_EngineMissing" xml:space="preserve"><value>The ResurgeBoot engine was not found (“engine” folder next to the program).</value></data>
+  <data name="Err_EngineNoResult" xml:space="preserve"><value>The engine returned no result.</value></data>
+  <data name="Err_EngineLoad" xml:space="preserve"><value>Could not load data from the engine:
+
+{0}</value></data>
+  <data name="Err_NeedAdmin" xml:space="preserve"><value>To write to the USB drive, ResurgeBoot must run as administrator. You can use simulation mode.</value></data>
+  <data name="Dev_Title" xml:space="preserve"><value>Choose device</value></data>
+  <data name="Dev_Search" xml:space="preserve"><value>Search</value></data>
+  <data name="Dev_SearchCue" xml:space="preserve"><value>Identifier, name, year or size (e.g. iMac14,4)</value></data>
+  <data name="Dev_Cat_macbook" xml:space="preserve"><value>MacBook / Pro / Air</value></data>
+  <data name="Dev_Cat_imac" xml:space="preserve"><value>iMac</value></data>
+  <data name="Dev_Cat_mini" xml:space="preserve"><value>Mac mini / Studio</value></data>
+  <data name="Dev_Cat_otros" xml:space="preserve"><value>Others</value></data>
+  <data name="Dev_Pick" xml:space="preserve"><value>— choose —</value></data>
+  <data name="Dev_Results" xml:space="preserve"><value>Results</value></data>
+  <data name="Dev_ResultsCount" xml:space="preserve"><value>Results ({0})</value></data>
+  <data name="Dev_NoResults" xml:space="preserve"><value>No results</value></data>
+  <data name="Dev_Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="Dev_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Dev_Selected" xml:space="preserve"><value>Selected:</value></data>
+  <data name="Dev_NativeUpTo" xml:space="preserve"><value>Last Apple version: macOS {0}</value></data>
+  <data name="Dev_NativeUnknown" xml:space="preserve"><value>Last Apple version: no data in OpenCore Legacy Patcher</value></data>
+  <data name="Dev_LatestOclp" xml:space="preserve"><value>Newest with OpenCore Legacy Patcher: {0}</value></data>
+  <data name="Dev_RecommendedIs" xml:space="preserve"><value>Recommended: {0}</value></data>
+  <data name="Dev_Hint" xml:space="preserve"><value>To find your model: on the Mac, Apple menu &gt; About This Mac &gt; More Info &gt; System Report &gt; “Model Identifier”.</value></data>
+  <data name="Prog_Title" xml:space="preserve"><value>Creating USB drive</value></data>
+  <data name="Prog_TitleSim" xml:space="preserve"><value>Simulation</value></data>
+  <data name="Prog_Starting" xml:space="preserve"><value>Starting...</value></data>
+  <data name="Prog_Background" xml:space="preserve"><value>RUN IN BACKGROUND</value></data>
+  <data name="Prog_Cancel" xml:space="preserve"><value>CANCEL</value></data>
+  <data name="Prog_Close" xml:space="preserve"><value>CLOSE</value></data>
+  <data name="Prog_Details" xml:space="preserve"><value>Details</value></data>
+  <data name="Prog_Done" xml:space="preserve"><value>Finished</value></data>
+  <data name="Prog_Failed" xml:space="preserve"><value>Failed</value></data>
+  <data name="Prog_Cancelled" xml:space="preserve"><value>Cancelled</value></data>
+  <data name="Prog_DoneSim" xml:space="preserve"><value>Simulation finished. Nothing was written to any disk.</value></data>
+  <data name="Prog_DoneReal" xml:space="preserve"><value>The USB drive is ready. Read LEEME-ResurgeBoot.txt on the drive for the steps on the Mac.</value></data>
+  <data name="Fix_Network" xml:space="preserve"><value>Check the PC's internet connection and try again. If you use a proxy or firewall, allow access to apple.com and github.com.</value></data>
+  <data name="Fix_Corrupt" xml:space="preserve"><value>The download arrived damaged. Try again; if it happens again, try another network.</value></data>
+  <data name="Fix_Release" xml:space="preserve"><value>Dortania changed the OpenCore Legacy Patcher release. Look for a newer version of ResurgeBoot.</value></data>
+  <data name="Fix_DriveChanged" xml:space="preserve"><value>Press the refresh button (↻), select the USB drive again and start over.</value></data>
+  <data name="Fix_DriveNotAllowed" xml:space="preserve"><value>For safety, ResurgeBoot only uses removable USB drives and never the system disk. Choose another USB drive.</value></data>
+  <data name="Fix_DriveSmall" xml:space="preserve"><value>Use a larger USB drive.</value></data>
+  <data name="Fix_Admin" xml:space="preserve"><value>Close ResurgeBoot and open it with right-click &gt; “Run as administrator”.</value></data>
+  <data name="Fix_Diskpart" xml:space="preserve"><value>Windows could not prepare the USB drive. Unplug it, plug it in again and retry. If it happens again, try another USB port or another drive.</value></data>
+  <data name="Fix_Letters" xml:space="preserve"><value>There are no free drive letters. Disconnect a drive you are not using and try again.</value></data>
+  <data name="Fix_PowerShell" xml:space="preserve"><value>Windows did not respond while reading the disks. Restart the PC and try again.</value></data>
+  <data name="Fix_Model" xml:space="preserve"><value>Choose another model or version with “Choose device”.</value></data>
+  <data name="Fix_Install" xml:space="preserve"><value>A ResurgeBoot file is missing. Download ResurgeBoot again and extract all of it before opening it.</value></data>
+  <data name="Fix_Bug" xml:space="preserve"><value>This is a ResurgeBoot bug, not something you did wrong. Tick “Details”, copy the log and report it on the project page.</value></data>
+  <data name="Err_WhatToDo" xml:space="preserve"><value>What to do: {0}</value></data>
+  <data name="Drive_Untouched" xml:space="preserve"><value>The USB drive was not modified.</value></data>
+  <data name="Drive_Incomplete" xml:space="preserve"><value>The USB drive is INCOMPLETE: do not use it on the Mac. Create it again with ResurgeBoot (or format it from Windows).</value></data>
+  <data name="Prog_CancelSafe" xml:space="preserve"><value>Cancel?
+
+The USB drive has not been touched yet.</value></data>
+  <data name="Prog_CancelDanger" xml:space="preserve"><value>WARNING! ResurgeBoot is erasing or writing the USB drive right now.
+
+If you cancel now, the drive will be unusable until you create it again or format it.
+
+Cancel anyway?</value></data>
+  <data name="Prog_CancelSim" xml:space="preserve"><value>Cancel the simulation?</value></data>
+  <data name="Notify_DoneTitle" xml:space="preserve"><value>ResurgeBoot: finished</value></data>
+  <data name="Notify_FailTitle" xml:space="preserve"><value>ResurgeBoot: failed</value></data>
+  <data name="Notify_Click" xml:space="preserve"><value>Click to see the details.</value></data>
+  <data name="Shutdown_Reason" xml:space="preserve"><value>ResurgeBoot is writing the USB drive. If you shut down now, the drive will be unusable.</value></data>
+</root>

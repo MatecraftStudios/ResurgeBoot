@@ -1,0 +1,83 @@
+name: "Resultado en un Mac / Result on a Mac"
+description: "Cuéntanos cómo fue ResurgeBoot en tu Mac (aunque haya fallado). / Tell us how ResurgeBoot went on your Mac (even if it failed)."
+title: "[Resultado] Modelo · macOS"
+labels: ["resultado"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Gracias.** Cada resultado sirve para que la aplicación diga a otros usuarios qué está probado en cada modelo.
+        **Thank you.** Every result helps the app tell other users what has been tested on each model.
+
+        ⚠️ **No escribas el número de serie de tu Mac ni datos personales.** / **Do not post your Mac's serial number or personal data.**
+  - type: input
+    id: modelo
+    attributes:
+      label: "Identificador del modelo / Model identifier"
+      description: "Menú Apple → Acerca de este Mac → Más información → Informe del sistema → «Identificador del modelo». También sale en ResurgeBoot. / Apple menu → About This Mac → More Info → System Report → \"Model Identifier\"."
+      placeholder: "iMac14,4"
+    validations:
+      required: true
+  - type: dropdown
+    id: macos
+    attributes:
+      label: "Versión de macOS / macOS version"
+      options:
+        - "Big Sur 11"
+        - "Monterey 12"
+        - "Ventura 13"
+        - "Sonoma 14"
+        - "Sequoia 15"
+        - "Tahoe 26 (beta)"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versión de ResurgeBoot / ResurgeBoot version"
+      description: "Botón «Acerca de» / \"About\" button."
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: resultado
+    attributes:
+      label: "Resultado / Result"
+      options:
+        - "Funciona: instalación completa y arranca sin pendrive / Works: full install and boots without the USB drive"
+        - "En parte: llegué hasta algún paso / Partly: I got to some step"
+        - "Falló / Failed"
+    validations:
+      required: true
+  - type: checkboxes
+    id: pasos
+    attributes:
+      label: "¿Hasta dónde llegaste? / How far did you get?"
+      description: "Marca todo lo que funcionó. / Tick everything that worked."
+      options:
+        - label: "Al encender con Opción (⌥) aparece «EFI Boot» / \"EFI Boot\" shows when powering on with Option (⌥)"
+        - label: "Sale el menú de OpenCore / The OpenCore menu shows"
+        - label: "Se abre la recuperación de macOS / macOS Recovery opens"
+        - label: "«Reinstalar macOS» encuentra macOS y empieza a descargar / \"Reinstall macOS\" finds macOS and starts downloading"
+        - label: "La instalación termina y llego al escritorio / The install finishes and I reach the desktop"
+        - label: "En el Finder se ve la partición RESURGE con OpenCore-Patcher.pkg / The RESURGE partition with OpenCore-Patcher.pkg shows in the Finder"
+        - label: "OpenCore instalado en el disco interno y arranca sin pendrive / OpenCore installed on the internal disk and it boots without the USB drive"
+        - label: "Root patches aplicados / Root patches applied"
+  - type: dropdown
+    id: red
+    attributes:
+      label: "Conexión a internet durante la instalación / Internet connection during the install"
+      options:
+        - "Wi-Fi"
+        - "Cable (Ethernet) / Cable (Ethernet)"
+        - "No llegué a esa parte / I did not get that far"
+  - type: textarea
+    id: fallos
+    attributes:
+      label: "¿Qué falló o no funciona? / What failed or does not work?"
+      description: "Mensaje de error exacto, en qué paso, y qué no funciona después (Wi-Fi, sonido, brillo...). Una foto de la pantalla ayuda. / Exact error message, at which step, and what does not work afterwards (Wi-Fi, sound, brightness...). A photo of the screen helps."
+  - type: textarea
+    id: otros
+    attributes:
+      label: "Otros datos / Other details"
+      description: "Versión de Windows, marca y tamaño del pendrive, cambios en el Mac (disco SSD, tarjeta Wi-Fi...). / Windows version, USB drive brand and size, changes to the Mac (SSD, Wi-Fi card...)."

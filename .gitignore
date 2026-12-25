@@ -1,0 +1,7 @@
+engine/vendor/
+__pycache__/
+*.pyc
+build/
+dist/
+ui/bin/
+ui/obj/

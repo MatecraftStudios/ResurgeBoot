@@ -1,0 +1,45 @@
+name: "Error de la aplicación en Windows / App error on Windows"
+description: "ResurgeBoot falla o hace algo raro en Windows. / ResurgeBoot fails or misbehaves on Windows."
+title: "[Error] "
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Si el problema es en el Mac (no arranca, no instala...), usa la plantilla «Resultado en un Mac».
+        If the problem is on the Mac (does not boot, does not install...), use the "Result on a Mac" template.
+  - type: input
+    id: version
+    attributes:
+      label: "Versión de ResurgeBoot / ResurgeBoot version"
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: "Versión de Windows / Windows version"
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: simulacion
+    attributes:
+      label: "¿Modo simulación activado? / Simulation mode on?"
+      options:
+        - "Sí / Yes"
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: que_paso
+    attributes:
+      label: "¿Qué pasó? / What happened?"
+      description: "Qué hiciste, qué esperabas y qué pasó. Copia el mensaje de error completo. / What you did, what you expected and what happened. Copy the full error message."
+    validations:
+      required: true
+  - type: textarea
+    id: pendrive
+    attributes:
+      label: "Pendrive y otros discos conectados / USB drive and other connected disks"
+      description: "Marca y tamaño del pendrive, y si había otros discos USB o lectores de tarjetas conectados. / USB drive brand and size, and whether other USB disks or card readers were connected."

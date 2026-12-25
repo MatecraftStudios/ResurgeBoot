@@ -1,0 +1,34 @@
+{
+  "_que_es": "Pruebas en Macs reales. Se escribe a mano (no lo genera build_models_db.py). Niveles: 'probada' = instalación completa y uso normal; 'parcial' = arranca y el instalador encuentra macOS, pero no se completó; 'fallida' = se probó y no funcionó. Lo que no está aquí sale como 'sin probar'.",
+  "pruebas": [
+    {
+      "modelo": "iMac14,4",
+      "macos": "ventura",
+      "nivel": "probada",
+      "metodo": "recuperacion_online",
+      "fecha": "2026-12-20",
+      "resurgeboot": "0.1.0 (aún como WinOCLP)",
+      "resultado": {
+        "es": "Instalación completa desde la recuperación, OpenCore en el disco interno y root patches (Intel Haswell). Una semana de uso estable.",
+        "en": "Full install from recovery, OpenCore on the internal disk and root patches (Intel Haswell). One week of stable use."
+      },
+      "notas": {
+        "es": "Los root patches hubo que aplicarlos dos veces. El audio en «Digital Out» es del sensor del conector de auriculares, no de ResurgeBoot.",
+        "en": "Root patches had to be applied twice. Audio stuck on \"Digital Out\" is the headphone jack sensor, not ResurgeBoot."
+      }
+    },
+    {
+      "modelo": "iMac14,4",
+      "macos": "sequoia",
+      "nivel": "parcial",
+      "metodo": "recuperacion_online",
+      "fecha": "2026-12",
+      "resurgeboot": "0.1.0",
+      "resultado": {
+        "es": "La recuperación arranca y el instalador encuentra macOS. No se completó la instalación.",
+        "en": "Recovery boots and the installer finds macOS. The install was not completed."
+      },
+      "notas": {"es": "", "en": ""}
+    }
+  ]
+}

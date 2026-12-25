@@ -1,0 +1,15 @@
+# Saltos de línea: en el repositorio se guardan como LF; Git los convierte al sacar los archivos.
+* text=auto
+# Los scripts de PowerShell y el código de Windows, siempre con CRLF.
+*.ps1  text eol=crlf
+*.cs   text eol=crlf
+*.resx text eol=crlf
+*.manifest text eol=crlf
+# Archivos de sumas: siempre LF (los lee "sha256sum" también en Linux y macOS).
+*.sha256 text eol=lf
+SHA256SUMS.txt text eol=lf
+# Binarios
+*.png binary
+*.ico binary
+*.exe binary
+*.zip binary

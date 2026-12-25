@@ -1,0 +1,22 @@
+{
+ "_comentario": "Casos de búsqueda compartidos por las pruebas del motor (Python) y de la interfaz (C#). 'primero' = primer resultado esperado; 'contiene' = deben aparecer; 'no_contiene' = no deben aparecer.",
+ "casos": [
+  {"q": "iMac14,4", "primero": "iMac14,4", "total": 1},
+  {"q": "imac14,4", "primero": "iMac14,4", "total": 1},
+  {"q": "14,4", "primero": "iMac14,4"},
+  {"q": "imac14", "contiene": ["iMac14,1", "iMac14,2", "iMac14,3", "iMac14,4"], "total": 4},
+  {"q": "iMac (21,5 pulgadas, 2014)", "primero": "iMac14,4", "total": 1},
+  {"q": "21,5 2014", "primero": "iMac14,4"},
+  {"q": "21.5 2014", "primero": "iMac14,4"},
+  {"q": "Mid 2014", "contiene": ["iMac14,4", "MacBookPro11,1"], "no_contiene": ["iMac15,1", "MacBookAir6,2"]},
+  {"q": "mediados de 2014", "contiene": ["iMac14,4"], "no_contiene": ["iMac15,1"]},
+  {"q": "macbook air 11", "contiene": ["MacBookAir3,1", "MacBookAir7,1"], "no_contiene": ["MacBookAir3,2"]},
+  {"q": "retina 5k", "contiene": ["iMac15,1", "iMac17,1"], "no_contiene": ["iMac16,2"]},
+  {"q": "mac mini 2012", "contiene": ["Macmini6,1", "Macmini6,2"], "total": 2},
+  {"q": "MÁC MINI", "contiene": ["Macmini3,1"]},
+  {"q": "xserve", "total": 2},
+  {"q": "aluminio", "primero": "MacBook5,1"},
+  {"q": "zzz", "total": 0},
+  {"q": "", "total": 0}
+ ]
+}

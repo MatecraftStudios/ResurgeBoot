@@ -1,0 +1,8 @@
+# Versiones exactas para compilar ResurgeBoot (las instala build.ps1 en build\venv).
+# packaging: lo usa el código de OCLP (constants.py) al construir el EFI.
+packaging==26.4
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+altgraph==0.17.5
+pefile==2024.8.26
+pywin32-ctypes==0.2.3
