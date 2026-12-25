@@ -121,6 +121,16 @@ def _all_disks() -> list:
     return data if isinstance(data, list) else [data]
 
 
+def _drive_letters(volumes: list) -> list:
+    """
+    Letras (C, D...) de las particiones de un disco. Una partición sin letra llega
+    de PowerShell como el carácter nulo ("\x00"), no como texto vacío: se descarta.
+    (Pasaba con el pendrive creado por ResurgeBoot, cuyas dos particiones no tienen letra.)
+    """
+    return [v["Letter"] for v in volumes
+            if len(v.get("Letter") or "") == 1 and v["Letter"].isascii() and v["Letter"].isalpha()]
+
+
 def _rejection_reason(d: dict, permitir_virtual: bool) -> str:
     """Devuelve por qué NO se puede usar este disco, o "" si se puede."""
     if d["IsSystem"] or d["IsBoot"] or d["HoldsSystemDrive"]:
@@ -149,10 +159,10 @@ def list_removable(permitir_virtual: bool = False) -> list:
         if motivo:
             log(t("l_excluido", numero=d['Number'], nombre=d['FriendlyName'], motivo=motivo))
             continue
-        letras = [v["Letter"] for v in d.get("Volumes") or [] if v.get("Letter")]
+        letras = _drive_letters(d.get("Volumes") or [])
         usable.append({
             "numero": d["Number"],
-            "nombre": d["FriendlyName"],
+            "nombre": d["FriendlyName"].strip(),   # algunos pendrives traen espacios delante (" PHILIPS USB")
             "tamano": d["Size"],
             "bus": d["BusType"],
             "id": d["UniqueId"],

@@ -37,6 +37,11 @@ class ReglasDeDiscos(unittest.TestCase):
     def test_pendrive_normal_se_acepta(self):
         self.assertEqual(usb._rejection_reason(disco(), False), "")
 
+    def test_particiones_sin_letra_no_dan_letras_raras(self):
+        """Caso real: el PHILIPS ya preparado (dos particiones sin letra) salía con letras '\x00'."""
+        vols = [{"Letter": "\x00"}, {"Letter": "\x00"}, {"Letter": ""}, {"Letter": None}, {"Letter": "D"}]
+        self.assertEqual(usb._drive_letters(vols), ["D"])
+
     def test_disco_del_sistema_nunca(self):
         for campo in ["IsSystem", "IsBoot", "HoldsSystemDrive"]:
             self.assertIn("sistema", usb._rejection_reason(disco(**{campo: True}), True))
